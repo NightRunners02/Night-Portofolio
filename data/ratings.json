@@ -1,0 +1,23 @@
+[
+  {
+    "id": "seed-1",
+    "name": "Raka Pratama",
+    "rating": 5,
+    "comment": "Desain neon dan efek glitch-nya keren banget! Navigasi sangat mulus.",
+    "createdAt": "2026-12-20T10:15:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "name": "Salsa Putri",
+    "rating": 5,
+    "comment": "Suka sama music player mengambangnya, tetap jalan waktu pindah halaman.",
+    "createdAt": "2026-12-24T14:30:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "name": "Dimas Aditya",
+    "rating": 4,
+    "comment": "Portofolio rapi dan responsif di HP. Detail proyeknya juga jelas.",
+    "createdAt": "2026-12-28T09:00:00.000Z"
+  }
+]

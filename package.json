@@ -1,0 +1,16 @@
+{
+  "name": "night02-portofolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portofolio pribadi interaktif milik NightRunners02",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -e \"console.log('Static site build ready')\"",
+    "lint": "node --check server.js && node --check assets/js/main.js && node --check assets/js/music.js && node --check rating/rating.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

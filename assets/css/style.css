@@ -1725,6 +1725,7 @@ section[id] {
   .nav-links.open li:nth-child(4) { transition-delay: 0.32s; }
   .nav-links.open li:nth-child(5) { transition-delay: 0.40s; }
   .nav-links.open li:nth-child(6) { transition-delay: 0.48s; }
+  .nav-links.open li:nth-child(7) { transition-delay: 0.56s; }
 
   .nav-links a {
     font-size: 1.1rem;
@@ -1924,7 +1925,6 @@ section[id] {
     font-size: 0.78rem;
     padding: 6px 16px;
   }
-  }
 
   .project-info h3 {
     font-size: 1.2rem;
@@ -2058,6 +2058,7 @@ section[id] {
     padding: 14px 18px;
     font-size: 0.9rem;
   }
+}
 
 
 /* ---------- 480px and below (Phone) ---------- */
@@ -2443,3 +2444,308 @@ section[id] {
     right: 12px;
   }
 }
+
+/* ========== SUBPAGE SPACING & FOLDER NAV ========== */
+.subpage-section {
+  padding-top: 130px;
+  min-height: calc(100vh - 90px);
+}
+
+.section-folder-action {
+  text-align: center;
+  margin-top: 38px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  margin-bottom: 14px;
+}
+
+.footer-links a {
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* ========== WEBSITE RATING SECTION ========== */
+.rating-section {
+  background: var(--bg);
+  position: relative;
+}
+
+.rating-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.rating-summary-card,
+.rating-form-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 30px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rating-summary-card:hover,
+.rating-form-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 12px 35px rgba(124, 58, 237, 0.12);
+}
+
+.rating-score-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 22px;
+}
+
+.rating-big-score {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.rating-stars-display {
+  display: flex;
+  gap: 6px;
+  font-size: 1.25rem;
+  color: #facc15;
+  margin-bottom: 6px;
+}
+
+.rating-stars-display .star-muted {
+  color: var(--border);
+}
+
+.rating-total-count {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
+.rating-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rating-bar-row {
+  display: grid;
+  grid-template-columns: 44px 1fr 34px;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--text-dim);
+}
+
+.rating-bar-track {
+  height: 8px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(45, 45, 94, 0.6);
+}
+
+.rating-bar-fill {
+  height: 100%;
+  background: var(--gradient);
+  border-radius: 999px;
+  width: 0%;
+  transition: width 0.5s ease;
+}
+
+.rating-form-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.rating-form-subtitle {
+  color: var(--text-dim);
+  font-size: 0.92rem;
+  margin-bottom: 20px;
+}
+
+.rating-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.rating-star-btn {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.rating-star-btn:hover,
+.rating-star-btn.hovered,
+.rating-star-btn.selected {
+  color: #facc15;
+  border-color: #facc15;
+  background: rgba(250, 204, 21, 0.12);
+  transform: translateY(-2px);
+}
+
+.rating-label-badge {
+  font-size: 0.88rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.rating-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rating-form input,
+.rating-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.rating-form input:focus,
+.rating-form textarea:focus {
+  border-color: var(--accent);
+}
+
+.rating-reviews-block {
+  margin-top: 40px;
+}
+
+.rating-reviews-title {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+
+.rating-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.rating-review-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.rating-review-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.rating-review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.rating-reviewer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rating-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.rating-reviewer h4 {
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.rating-reviewer span {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+
+.rating-review-stars {
+  color: #facc15;
+  font-size: 0.85rem;
+  display: flex;
+  gap: 3px;
+}
+
+.rating-review-comment {
+  color: var(--text-dim);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+  .rating-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .rating-summary-card,
+  .rating-form-card {
+    padding: 22px 18px;
+  }
+
+  .rating-big-score {
+    font-size: 2.6rem;
+  }
+
+  .rating-star-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+}
+

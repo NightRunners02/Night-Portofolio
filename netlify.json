@@ -1,0 +1,55 @@
+{
+  "build": {
+    "publish": "."
+  },
+  "redirects": [
+    {
+      "from": "/beranda",
+      "to": "/beranda/index.html",
+      "status": 200
+    },
+    {
+      "from": "/tentang",
+      "to": "/tentang/index.html",
+      "status": 200
+    },
+    {
+      "from": "/keahlian",
+      "to": "/keahlian/index.html",
+      "status": 200
+    },
+    {
+      "from": "/proyek",
+      "to": "/projects/index.html",
+      "status": 200
+    },
+    {
+      "from": "/projects",
+      "to": "/projects/index.html",
+      "status": 200
+    },
+    {
+      "from": "/rating",
+      "to": "/rating/index.html",
+      "status": 200
+    },
+    {
+      "from": "/faq",
+      "to": "/faq/index.html",
+      "status": 200
+    },
+    {
+      "from": "/kontak",
+      "to": "/kontak/index.html",
+      "status": 200
+    }
+  ],
+  "headers": [
+    {
+      "for": "/assets/*",
+      "values": {
+        "Cache-Control": "public, max-age=86400"
+      }
+    }
+  ]
+}

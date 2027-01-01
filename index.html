@@ -4,21 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Night02 - Portofolio</title>
+  <meta name="description" content="Portofolio pribadi interaktif milik NightRunners02 — seorang creative developer yang berfokus pada pembuatan pengalaman web modern, responsif, dan interaktif.">
+  <meta property="og:title" content="Night02 - Portofolio">
+  <meta property="og:description" content="Portofolio pribadi interaktif milik NightRunners02 — seorang creative developer yang berfokus pada pembuatan pengalaman web modern, responsif, dan interaktif.">
   <link rel="icon" type="image/jpeg" href="https://i.ibb.co.com/6cPtZ5gF/anime-girl.jpg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
+  <!-- NAVBAR / SIDEBAR -->
   <nav class="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-logo"><span class="logo-text"></span>Night</span><span class="logo-rgb">02</span></a>
+      <a href="#home" class="nav-logo"><span class="logo-text">Night</span><span class="logo-rgb">02</span></a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="active">Beranda</a></li>
         <li><a href="#about">Tentang</a></li>
         <li><a href="#skills">Keahlian</a></li>
         <li><a href="#projects">Proyek</a></li>
+        <li><a href="#rating">Rating</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Kontak</a></li>
       </ul>
@@ -101,6 +105,9 @@
           </div>
         </div>
       </div>
+      <div class="section-folder-action reveal">
+        <a href="tentang/" class="btn outline-btn">Buka Halaman Tentang →</a>
+      </div>
     </div>
   </section>
 
@@ -139,6 +146,9 @@
           <h3>Figma <span class="skill-percent">70%</span></h3>
           <div class="skill-bar"><div class="skill-progress figma"></div></div>
         </div>
+      </div>
+      <div class="section-folder-action reveal">
+        <a href="keahlian/" class="btn outline-btn">Buka Halaman Keahlian →</a>
       </div>
     </div>
   </section>
@@ -187,6 +197,87 @@
             <a href="projects/game-platform.html" class="btn small-btn">Lihat Proyek →</a>
           </div>
         </div>
+      </div>
+      <div class="section-folder-action reveal">
+        <a href="projects/" class="btn outline-btn">Buka Halaman Proyek →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBSITE RATING -->
+  <section id="rating" class="rating-section">
+    <div class="container">
+      <h2 class="section-title reveal">Rating Website</h2>
+      <div class="rating-wrapper">
+        <div class="rating-summary-card reveal">
+          <div class="rating-score-header">
+            <div class="rating-big-score" id="ratingAverageScore">4.7</div>
+            <div>
+              <div class="rating-stars-display" id="ratingAverageStars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="rating-total-count" id="ratingTotalCount">Memuat ulasan pengunjung...</p>
+            </div>
+          </div>
+          <div class="rating-breakdown">
+            <div class="rating-bar-row">
+              <span>5 ★</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" id="ratingBar5"></div></div>
+              <span id="ratingCount5">0</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>4 ★</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" id="ratingBar4"></div></div>
+              <span id="ratingCount4">0</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>3 ★</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" id="ratingBar3"></div></div>
+              <span id="ratingCount3">0</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>2 ★</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" id="ratingBar2"></div></div>
+              <span id="ratingCount2">0</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>1 ★</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" id="ratingBar1"></div></div>
+              <span id="ratingCount1">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rating-form-card reveal">
+          <h3>Beri Nilai Portofolio Ini</h3>
+          <p class="rating-form-subtitle">Bagaimana pengalaman Anda menjelajahi website Night02?</p>
+          <div class="rating-picker" role="group" aria-label="Pilih bintang rating">
+            <button type="button" class="rating-star-btn" data-value="1" aria-label="1 bintang"><i class="fas fa-star"></i></button>
+            <button type="button" class="rating-star-btn" data-value="2" aria-label="2 bintang"><i class="fas fa-star"></i></button>
+            <button type="button" class="rating-star-btn" data-value="3" aria-label="3 bintang"><i class="fas fa-star"></i></button>
+            <button type="button" class="rating-star-btn" data-value="4" aria-label="4 bintang"><i class="fas fa-star"></i></button>
+            <button type="button" class="rating-star-btn" data-value="5" aria-label="5 bintang"><i class="fas fa-star"></i></button>
+            <span class="rating-label-badge" id="ratingSelectedLabel">5 ★ Luar Biasa!</span>
+          </div>
+          <form class="rating-form" id="ratingForm">
+            <input type="text" id="ratingName" placeholder="Nama Anda" maxlength="60" required>
+            <textarea id="ratingComment" placeholder="Tulis ulasan singkat Anda tentang website ini..." rows="3" maxlength="400" required></textarea>
+            <button type="submit" class="btn primary-btn">Kirim Rating <i class="fas fa-star"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="rating-reviews-block reveal">
+        <h3 class="rating-reviews-title">Ulasan Pengunjung Terbaru</h3>
+        <div class="rating-reviews-grid" id="ratingReviewsList"></div>
+      </div>
+
+      <div class="section-folder-action reveal">
+        <a href="rating/" class="btn outline-btn">Buka Halaman Rating →</a>
       </div>
     </div>
   </section>
@@ -251,6 +342,9 @@
           </div>
         </div>
       </div>
+      <div class="section-folder-action reveal">
+        <a href="faq/" class="btn outline-btn">Buka Halaman FAQ →</a>
+      </div>
     </div>
   </section>
 
@@ -295,17 +389,30 @@
           <button type="submit" class="btn primary-btn">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
         </form>
       </div>
+      <div class="section-folder-action reveal">
+        <a href="kontak/" class="btn outline-btn">Buka Halaman Kontak →</a>
+      </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
+    <div class="footer-links">
+      <a href="beranda/">Beranda</a>
+      <a href="tentang/">Tentang</a>
+      <a href="keahlian/">Keahlian</a>
+      <a href="projects/">Proyek</a>
+      <a href="rating/">Rating</a>
+      <a href="faq/">FAQ</a>
+      <a href="kontak/">Kontak</a>
+    </div>
     <p>&copy; 2026 <span class="glow">Night02</span>. Hak Cipta Dilindungi.</p>
   </footer>
 
   <!-- Typed.js for typing effect -->
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="script.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="rating/rating.js"></script>
 
   <!-- Floating Music Player -->
   <button class="music-toggle" id="musicToggle" title="Putar Musik">
@@ -320,70 +427,9 @@
       </div>
     </div>
     <audio id="musicPlayer" controls preload="none">
-      <source src="musik/Tetrix Bass &amp; ROY KNOX - When I'm Gone (feat. Ellen Louise)  Dubstep  NCS - Copyright Free Music.mp3" type="audio/mpeg">
+      <source src="assets/musik/Tetrix Bass &amp; ROY KNOX - When I'm Gone (feat. Ellen Louise)  Dubstep  NCS - Copyright Free Music.mp3" type="audio/mpeg">
     </audio>
   </div>
-  <script>
-    const musicToggle = document.getElementById('musicToggle');
-    const musicWidget = document.getElementById('musicWidget');
-    const musicPlayer = document.getElementById('musicPlayer');
-    let musicOpen = false;
-
-    // Cek apakah ada state musik yang tersimpan
-    const savedState = localStorage.getItem('musicState');
-    if (savedState) {
-      const state = JSON.parse(savedState);
-      if (state.playing) {
-        musicPlayer.currentTime = state.currentTime;
-        musicPlayer.play().then(() => {
-          musicOpen = false;
-          // Widget tetap tertutup, lagu jalan di background
-        }).catch(() => {});
-      }
-    }
-
-    // Simpan state musik setiap 2 detik
-    setInterval(() => {
-      const state = {
-        playing: !musicPlayer.paused && !musicPlayer.ended,
-        currentTime: musicPlayer.currentTime,
-      };
-      localStorage.setItem('musicState', JSON.stringify(state));
-    }, 2000);
-
-    musicToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-
-      if (!musicOpen) {
-        musicOpen = true;
-        musicWidget.classList.add('open');
-        musicToggle.classList.add('playing');
-        musicToggle.innerHTML = '<i class="fas fa-times"></i>';
-        musicPlayer.play();
-      } else {
-        musicOpen = false;
-        musicWidget.classList.remove('open');
-        musicToggle.classList.remove('playing');
-        musicToggle.innerHTML = '<i class="fas fa-music"></i>';
-        musicPlayer.pause();
-        musicPlayer.currentTime = 0;
-        // Hapus state karena user sengaja stop
-        localStorage.removeItem('musicState');
-      }
-    });
-
-    // Klik di luar → widget tutup, tapi lagu TETAP jalan
-    document.addEventListener('click', (e) => {
-      if (musicOpen &&
-          !musicWidget.contains(e.target) &&
-          !musicToggle.contains(e.target)) {
-        musicOpen = false;
-        musicWidget.classList.remove('open');
-        musicToggle.classList.remove('playing');
-        musicToggle.innerHTML = '<i class="fas fa-music"></i>';
-        // Lagu tetap jalan
-      }
-    });
-  </script>
+  <script src="assets/js/music.js"></script>
 </body>
 </html>
